@@ -1,0 +1,66 @@
+{
+  "name": "@furryhurry/furrycore",
+  "version": "0.1.0",
+  "description": "FurryCore: 24 procedural animated animals for the Furry Hurry ecosystem (three.js). SDF-sculpted bodies, dual-quaternion skinning, GPU fur, feathers and scales, IK locomotion and actions.",
+  "license": "MIT",
+  "author": "Furry Hurry (based on threejs-procedural-animals by Majid Manzarpour)",
+  "homepage": "https://github.com/SatyajitBeura2468/animals-pack-furryhurry-v2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SatyajitBeura2468/animals-pack-furryhurry-v2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SatyajitBeura2468/animals-pack-furryhurry-v2/issues"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+    "./species/*": "./src/species/*/index.js",
+    "./worker": "./src/worker.js",
+    "./bake": "./src/bake.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "furrycore-bake": "./tools/bake.mjs"
+  },
+  "sideEffects": ["./src/worker.js"],
+  "files": [
+    "src/**/*.js",
+    "src/index.d.ts",
+    "tools/bake.mjs",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "llms.txt"
+  ],
+  "engines": { "node": ">=18" },
+  "peerDependencies": { "three": ">=0.160.0" },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "1.56",
+    "three": "^0.186.0"
+  },
+  "scripts": {
+    "build:showcase": "node showcase/build.mjs",
+    "build:pages": "node showcase/build.mjs --pages",
+    "test": "node tools/test.mjs"
+  },
+  "keywords": [
+    "furryhurry",
+    "furrycore",
+    "three",
+    "threejs",
+    "procedural",
+    "animals",
+    "animation",
+    "ik",
+    "fur",
+    "sdf",
+    "creatures",
+    "gamedev",
+    "webgl"
+  ]
+}
